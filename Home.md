@@ -19,7 +19,7 @@ Seam carving, also known as "Content-Aware Image Resizing" by the original autho
 
 ![](https://raw.githubusercontent.com/EvergreenTree/Seam-Carving-C-implementation/master/pic/fu/fu_seam0.jpg)
 
-5. Delete more seams:
+5. Delete more seams (10 and 30 respectively):
 
 ![](https://raw.githubusercontent.com/EvergreenTree/Seam-Carving-C-implementation/master/pic/fu/fu_10.jpg)
 ![](https://raw.githubusercontent.com/EvergreenTree/Seam-Carving-C-implementation/master/pic/fu/fu_30.jpg)
@@ -28,3 +28,10 @@ Seam carving, also known as "Content-Aware Image Resizing" by the original autho
 
 ![](https://raw.githubusercontent.com/EvergreenTree/Seam-Carving-C-implementation/master/pic/fu/fu_10_new.jpg)
 ![](https://raw.githubusercontent.com/EvergreenTree/Seam-Carving-C-implementation/master/pic/fu/fu_30_new.jpg)
+
+7. Other Examples
+![](https://raw.githubusercontent.com/EvergreenTree/Seam-Carving-C-implementation/master/pic/lena/lena_10_central.jpg)
+![](https://raw.githubusercontent.com/EvergreenTree/Seam-Carving-C-implementation/master/pic/lena/lena_30_central.jpg)
+
+![](https://raw.githubusercontent.com/EvergreenTree/Seam-Carving-C-implementation/master/pic/lena/lena_10_new.jpg)
+![](https://raw.githubusercontent.com/EvergreenTree/Seam-Carving-C-implementation/master/pic/lena/lena_30_new.jpg)
