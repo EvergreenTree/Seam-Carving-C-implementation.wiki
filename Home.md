@@ -99,7 +99,7 @@ With [ImageMagick](http://imagemagick.org/script/index.php), one can easily impl
 It's exactly the same to delete seams that are horizontal (left-to-right), provided in the code.
 
 ## Size Expansions (Enlarging)
-Insert seams with averaging its two neighbors who have the least energy. Furthermore, Content Amplification is mentioned in the reference.
+Insert seams with averaging its two neighbors who have the least energy. Furthermore, "Content Amplification" is mentioned in the reference (which is as simple as scaling larger and applying Seam-carving).
 
 ## interactive foreground/background area editing
 The automatic-computed energy is usually not perfect, so it's helpful to adjust it manually, or with further modification, for example:
