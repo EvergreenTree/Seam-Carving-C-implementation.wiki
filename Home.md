@@ -51,7 +51,7 @@ Seam carving, also known as "Content-Aware Image Resizing" by the original autho
 
 ## Different Kernels for edge detection
 
-* Central difference: Note -- after filtering with a 3*3 window, the picture size will shrink for each direction. So for margin values, enlarging the margin by 1 is used here, in order to get outcome with the same size of the original picture.
+* Central difference: Note -- after filtering with a 3*3 window, the picture size will shrink for each direction. As a result, we must enlarge (continuously) the margin by 1, in order to make the outcome to be the same size of the original picture.
 
 * Sobel Operatior: The 3*3 filter is given by:
 
