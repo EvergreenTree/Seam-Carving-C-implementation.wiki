@@ -59,6 +59,20 @@ Seam carving, also known as "Content-Aware Image Resizing" by the original autho
 
 ![](http://chart.apis.google.com/chart?cht=tx&chl=E=|L_x|%2B|L_y|)
 
+Outcome:
+
+10 seams with Sobel Detector (Compare with above)
+
+![](https://raw.githubusercontent.com/EvergreenTree/Seam-Carving-C-implementation/master/pic/fu/fu_10_sobel.jpg)
+
+![](https://raw.githubusercontent.com/EvergreenTree/Seam-Carving-C-implementation/master/pic/fu/fu_10_sobel_new.jpg)
+
+30 seams with Sobel Detector
+
+![](https://raw.githubusercontent.com/EvergreenTree/Seam-Carving-C-implementation/master/pic/lena/lena_30_Sobel.jpg)
+
+![](https://raw.githubusercontent.com/EvergreenTree/Seam-Carving-C-implementation/master/pic/lena/lena_30_new_sobel.jpg)
+
 # Comparison:
 Original:
 
