@@ -92,8 +92,8 @@ Comparison by scaling:
 
 
 # More ideas:
-## interface for picture formats through a pipe & API implementation
-With [ImageMagick](http://imagemagick.org/script/index.php), one can easily implement a pipe of the function which allows arbitrary picture formats that ImageMagick can handle (commented in the code).
+## interface for picture formats through a pipe
+With [ImageMagick](http://imagemagick.org/script/index.php), one can easily implement a pipe of the function which allows arbitrary picture formats that ImageMagick can handle (commented in the code). 
 
 ## Horizontal shrinkage
 It's exactly the same to delete seams that are horizontal (left-to-right), provided in the code.
